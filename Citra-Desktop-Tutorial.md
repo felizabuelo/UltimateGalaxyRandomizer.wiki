@@ -31,6 +31,46 @@ Step 3
 5. When it's done, on Karameru open ie6_b.fa (from Galaxy Random/ExtractedRomFs)
 6. On Karameru do a right click on ie6_b.fa and select "Extract ie6_b_fa"
 7. wait the extract process
-8. When it's done, on karameru click on "Tools > Compression > Decompress and select gds.pack.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
-9. On karameru Open gds.pack_pck.decomp.pck
-10. On karameru do a right click on gds.pack_pck.decomp.pck and select "Extract gds.pack_decomp.pck..."
+8. When it's done, on karameru click on "Tools > Compression > Decompress and select gds_pack.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
+9. On karameru Open gds_pack_pck.decomp.pck
+10. On karameru do a right click on gds_pack_pck.decomp.pck and select "Extract gds_pack_decomp.pck..."
+11. Now all your files are ready, I recommend to make a copy of the extractedromfs folder, it will save your time if you want to do a new random
+
+Step 4
+1. Run UltimateGalaxyRandomizer, if you have a warning from your antivirus, allow the file is a fake positive (the file is 100% clean, if you don'ttrust stop the tutorial)
+2. On UltimateGalaxyRandomizer click on Open and select your extractedromfs ((from Galaxy Random/ExtractedRomFs)
+3. Choose your options, when you have selected all your options click on "Randomize (Save)" button
+4. Wait... (if you have an error during the random process, join the discord)
+5. The random process take almost 1 minute without player swap and 2-3 minutes with player swap, if you exceed 5 minutes close the application and retry the tutorial
+6. When it's done the application says "done", you can close the application
+
+Step 5
+1. Run Karameru
+2. On karameru open gds_pack_pck.decomp.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
+3. On karameru do a right click on gds_pack_pck.decomp.pck and select replace, after select confirm button
+4. Karameru says "replaced x files" (x is just a random number)
+5. Save and wait
+6. When it's done close karameru and open a new karameru
+7. On the new Karameru click on Tools > Compression > Level 5 > Compress > LZ10 and select your gds_pack_pck.decomp.pck 
+8. Karameru open a new file explorer, if you have a file nammed gds_pack.pck delete it and save your new file with gds_pack.pck name
+9. Go to Galaxy Random/ExtractedRomFs/ie6_a_fa folder, copy gds_pack.pck to Galaxy Random/ExtractedRomFs/ie6_b_fa folder
+
+Step 6
+1. Close Karameru and open a new Karameru
+2. On Karameru open ie6_a.fa (from Galaxy Random/ExtractedRomFs)
+3. On karameru do a right click on ie6_a_fa and select replace, after select confirm button
+4. Karameru says "replaced x files" (x is just a random number)
+5. Save and wait
+7. On Karameru open ie6_b.fa (from Galaxy Random/ExtractedRomFs)
+8. On karameru do a right click on ie6_b_fa and select replace, after select confirm button
+9. Karameru says "replaced x files" (x is just a random number)
+9. Save and wait
+
+Step 7
+1. Copy ie6_a.fa and ie6_b.fa (from Galaxy Random/ExtractedRomFs)
+2. Run Citra
+3. On Citra right click on your Galaxy game, and click on "Open mod location"
+4. Citra open a new file explorer
+5. Create a new folder called "romfs"
+7. Paste ie6_a.fa and ie6_b.fa
+8. Your game is randomized!
