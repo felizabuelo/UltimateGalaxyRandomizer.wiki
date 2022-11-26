@@ -24,3 +24,13 @@ Step 2
 > 5. On Citra click on "Add new game path" and select your "Rom 3ds" folder. Now citra can load all your roms in the home!
 
 Step 3
+1. Run Karameru.exe (from kuriimu-v1.0.15-47d7462b folder)
+2. On Karameru Open ie6_a.fa (from Galaxy Random/ExtractedRomFs)
+3. On Karameru do a right click on ie6_a.fa and select "Extract ie6_a_fa"
+4. Wait the extract process
+5. When it's done, on Karameru open ie6_b.fa (from Galaxy Random/ExtractedRomFs)
+6. On Karameru do a right click on ie6_b.fa and select "Extract ie6_b_fa"
+7. wait the extract process
+8. When it's done, on karameru click on "Tools > Compression > Decompress and select gds.pack.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
+9. On karameru Open gds.pack_pck.decomp.pck
+10. On karameru do a right click on gds.pack_pck.decomp.pck and select "Extract gds.pack_decomp.pck..."
