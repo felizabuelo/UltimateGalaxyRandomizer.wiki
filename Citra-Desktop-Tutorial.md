@@ -7,6 +7,15 @@ Step 1
 Step 2
 1. Run Citra
 2. On Citra do a right Click on your IEGOGALAXY game and click on "Extract romfs"
+3. Wait... 
+4. When it's done Citra open a new window with the content of galaxy game
+5. Copy ie6_a.fa and ie6_b.fa
+6. Create a new folder in a safe path (a location you can easily access)
+7. Rename the new folder to "Galaxy Random"
+8. Click on "Galaxy Random"
+9. Create a new folder in "Galaxy Random"
+10. Rename the new folder to "ExtractedRomFs"
+11. Paste ie6_a.fa and ie6_b.fa in ExtractedRomFs folder
 > If you don't see your IEGOGALAXY game on citra:
 > 1. Create a new folder 
 > 2. Rename it "Rom 3ds"
@@ -15,6 +24,3 @@ Step 2
 > 5. On Citra click on "Add new game path" and select your "Rom 3ds" folder. Now citra can load all your roms in the home!
 
 Step 3
-1. Create a new folder in a safe path (a location you can easily access)
-2. Rename the new folder to "Galaxy Random"
-3. Click on "Galaxy Random"
