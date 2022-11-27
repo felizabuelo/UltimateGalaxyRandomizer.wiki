@@ -31,10 +31,13 @@ Step 3
 5. When it's done, on Karameru open ie6_b.fa (from Galaxy Random/ExtractedRomFs)
 6. On Karameru do a right click on ie6_b.fa and select "Extract ie6_b_fa"
 7. wait the extract process
-8. When it's done, on karameru click on "Tools > Compression > Decompress and select gds_pack.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
-9. On karameru Open gds_pack_pck.decomp.pck
-10. On karameru do a right click on gds_pack_pck.decomp.pck and select "Extract gds_pack_decomp.pck..."
-11. Now all your files are ready, I recommend to make a copy of the extractedromfs folder, it will save your time if you want to do a new random
+8. When it's done, go to Galaxy Random/ExtractedRomFs/ie6_b_fa/data/img folder
+9. Open mini.xb on karameru
+10. On Karameru do a right click on mini.xb and select "Extract mini_xb"
+11. Wait the extract process, when it's done on karameru click on "Tools > Compression > Decompress and select gds_pack.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
+12. On karameru Open gds_pack_pck.decomp.pck
+13. On karameru do a right click on gds_pack_pck.decomp.pck and select "Extract gds_pack_decomp.pck..."
+14. Now all your files are ready, I recommend to make a copy of the extractedromfs folder, it will save your time if you want to do a new random
 
 Step 4
 1. Run UltimateGalaxyRandomizer, if you have a warning from your antivirus, allow the file is a fake positive (the file is 100% clean, if you don'ttrust stop the tutorial)
