@@ -34,7 +34,7 @@ Step 3
 8. When it's done, go to Galaxy Random/ExtractedRomFs/ie6_b_fa/data/img folder
 9. Open mini.xb on karameru
 10. On Karameru do a right click on mini.xb and select "Extract mini_xb"
-11. Wait the extract process, when it's done on karameru click on "Tools > Compression > Decompress and select gds_pack.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
+11. Wait the extract process, when it's done on karameru click on Tools > Compression > Level 5 > Decompress and select gds_pack.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
 12. On karameru Open gds_pack_pck.decomp.pck
 13. On karameru do a right click on gds_pack_pck.decomp.pck and select "Extract gds_pack_decomp.pck..."
 14. Now all your files are ready, I recommend to make a copy of the extractedromfs folder, it will save your time if you want to do a new random
