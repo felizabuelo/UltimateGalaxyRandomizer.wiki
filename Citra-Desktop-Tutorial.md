@@ -46,6 +46,14 @@ Step 4
 
 Step 5
 1. Run Karameru
+2. On karameru open mini.xb (from Galaxy Random/ExtractedRomFs/ie6_b_fa/data/img)
+3. On karameru do a right click on mini.xb and select replace, after select confirm button
+4. Karameru says "replaced x files" (x is just a random number)
+5. Save and wait
+6. When it's done close karameru
+
+Step 6
+1. Run Karameru
 2. On karameru open gds_pack_pck.decomp.pck (from Galaxy Random/ExtractedRomFs/ie6_a_fa)
 3. On karameru do a right click on gds_pack_pck.decomp.pck and select replace, after select confirm button
 4. Karameru says "replaced x files" (x is just a random number)
@@ -55,7 +63,7 @@ Step 5
 8. Karameru open a new file explorer, if you have a file nammed gds_pack.pck delete it and save your new file with gds_pack.pck name
 9. Go to Galaxy Random/ExtractedRomFs/ie6_a_fa folder, copy gds_pack.pck to Galaxy Random/ExtractedRomFs/ie6_b_fa folder
 
-Step 6
+Step 7
 1. Close Karameru and open a new Karameru
 2. On Karameru open ie6_a.fa (from Galaxy Random/ExtractedRomFs)
 3. On karameru do a right click on ie6_a_fa and select replace, after select confirm button
@@ -66,7 +74,7 @@ Step 6
 9. Karameru says "replaced x files" (x is just a random number)
 9. Save and wait
 
-Step 7
+Step 8
 1. Copy ie6_a.fa and ie6_b.fa (from Galaxy Random/ExtractedRomFs)
 2. Run Citra
 3. On Citra right click on your Galaxy game, and click on "Open mod location"
