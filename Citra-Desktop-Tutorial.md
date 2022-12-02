@@ -1,6 +1,6 @@
 Step 1 
 1. Download Kuriimu: https://github.com/IcySon55/Kuriimu/releases/tag/v1.0.15
-2. Download UltimateGalaxyRandomizer: https://github.com/Tiniifan/UltimateGalaxyRandomizer/releases/tag/1.0.0.0
+2. Download UltimateGalaxyRandomizer: https://github.com/Tiniifan/UltimateGalaxyRandomizer/releases/tag/1.0.0.2
 3. Download and install Winrar (if you don't have it): https://www.win-rar.com/start.html?&L=10
 4. Now you can extract kuriimu-v1.0.15-47d7462b.rar with winrar, you get 3 applications kuriimu, karameru and kukki and lots of files, we will use this application later
 
