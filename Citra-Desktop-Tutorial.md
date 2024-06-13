@@ -1,6 +1,7 @@
 ### Disclaimer
 
 This tutorial is only for the CITRA Desktop citra
+- It's no longer possible to download citra official due to the discontinuation of this emulator, we advise you to find a link to download it, we will not provide any link of downloading.
 - The tutorial is divided into steps (like Step 1 Download Stuff), and each step has sub-steps (like 1. Download Kuriimu...).   
   If you want you random to work properly, no step must be skipped, otherwise your random will be incomplete or will not work!  
   You can't skip steps! Sometime you can skip sub-steps only if it says you have the right  
